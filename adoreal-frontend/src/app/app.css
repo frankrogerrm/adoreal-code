@@ -1,0 +1,23 @@
+/* src/app/app.css */
+
+/* Main app container styles */
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+/* Navbar custom styles */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.navbar-brand i {
+  font-size: 1.8rem;
+}
+
+/* Footer styles */
+footer {
+  margin-top: auto;
+  border-top: 1px solid #dee2e6;
+}

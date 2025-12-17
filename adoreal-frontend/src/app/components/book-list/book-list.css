@@ -1,0 +1,44 @@
+/* src/app/components/book-list/book-list.css */
+
+/* Book list container */
+:host {
+  display: block;
+}
+
+/* Table hover effect enhancement */
+.table-hover tbody tr:hover {
+  background-color: rgba(0, 123, 255, 0.05);
+  cursor: pointer;
+}
+
+/* Action buttons styling */
+.btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Card animations */
+.card {
+  animation: fadeInUp 0.4s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Empty state styling */
+.text-muted {
+  color: #6c757d !important;
+}
+
+/* Loading spinner center alignment */
+.spinner-border {
+  margin: 2rem auto;
+}

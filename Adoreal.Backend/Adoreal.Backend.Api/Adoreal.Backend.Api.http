@@ -1,0 +1,6 @@
+@Adoreal.Backend.Api_HostAddress = http://localhost:5273
+
+GET {{Adoreal.Backend.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

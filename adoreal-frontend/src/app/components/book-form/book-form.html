@@ -1,0 +1,68 @@
+<div class="card shadow">
+  <div class="card-header bg-primary text-white">
+    <h4 class="mb-0">Add New Book</h4>
+  </div>
+  <div class="card-body">
+    <form (ngSubmit)="onSubmit()" #bookForm="ngForm">
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="title" class="form-label">Title <span class="text-danger">*</span></label>
+          <input
+            type="text"
+            class="form-control"
+            id="title"
+            name="title"
+            [(ngModel)]="book.title"
+            required
+            placeholder="Enter book title"
+            [disabled]="loading"
+          />
+        </div>
+
+        <div class="col-md-6 mb-3">
+          <label for="author" class="form-label">Author <span class="text-danger">*</span></label>
+          <input
+            type="text"
+            class="form-control"
+            id="author"
+            name="author"
+            [(ngModel)]="book.author"
+            required
+            placeholder="Enter author name"
+            [disabled]="loading"
+          />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6 mb-3">
+          <label for="year" class="form-label"
+            >Publication Year <span class="text-danger">*</span></label
+          >
+          <input
+            type="number"
+            class="form-control"
+            id="year"
+            name="year"
+            [(ngModel)]="book.year"
+            required
+            min="1000"
+            [max]="currentYear + 1"
+            placeholder="Enter publication year"
+            [disabled]="loading"
+          />
+        </div>
+      </div>
+
+      <div class="d-flex gap-2">
+        <button type="submit" class="btn btn-primary" [disabled]="!bookForm.form.valid || loading">
+          <span *ngIf="loading" class="spinner-border spinner-border-sm me-2" role="status"></span>
+          {{ loading ? 'Creating...' : 'Create Book' }}
+        </button>
+        <button type="button" class="btn btn-secondary" (click)="resetForm()" [disabled]="loading">
+          Reset
+        </button>
+      </div>
+    </form>
+  </div>
+</div>

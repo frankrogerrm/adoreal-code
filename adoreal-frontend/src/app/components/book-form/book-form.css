@@ -1,0 +1,55 @@
+/* src/app/components/book-form/book-form.css */
+
+/* Form card styling */
+:host {
+  display: block;
+}
+
+.card {
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+/* Form input focus states */
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Required field indicator */
+.text-danger {
+  color: #dc3545 !important;
+}
+
+/* Button group spacing */
+.d-flex.gap-2 {
+  gap: 0.5rem;
+}
+
+/* Alert animations */
+.alert {
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Button loading state */
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Form labels */
+.form-label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}

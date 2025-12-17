@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Adoreal.Backend.Api/Adoreal.Backend.Api.csproj" />
+  <Project Path="Adoreal.Backend.Service/Adoreal.Backend.Service.csproj" />
+</Solution>
